@@ -65,7 +65,6 @@ For example:
 We are using the [Gitflow Workflow](https://www.atlassian.com/git/tutorials/comparing-workflows/gitflow-workflow):
 * No direct commits to master are allowed!
 * The `master` branch serves as an integration branch for features. 
-* The `develop` branch serves as an integration branch for features. 
 * Each new feature should be branched off from `master` and should be pushed to the central repository.
 * After task is finished, create merge request for the feature.
 * Technical tasks, hotfixes and refactoring can be made in `master` without branching off
