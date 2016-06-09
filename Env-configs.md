@@ -1,3 +1,6 @@
+If you need to set up environment variables - just copy ```.env.example``` to ```.env``` and feel free to set up
+
+The ```.env.example``` looks like
 ```sh
 # ENV_CONFIG
 # can be:
