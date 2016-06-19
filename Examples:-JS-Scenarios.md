@@ -12,9 +12,9 @@ For subscribe on messages from devices, you need to use ```api.on('message', ['d
 SMART_HOUSE
 	    .get_api('0.0.1')
 	    .then(function(api){
-	        api.on('message', ['temperature_outside', 'temperature_inside' ], function() {
-	            console.log('New message from temperature_outside device', api.device.get('temperature_outside').value);
-	            console.log('New message from temperature_inside device', api.device.get('temperature_inside').value);
+	        api.on('message', ['temperature', 'humidity'], function() {
+	            console.log('New message from temperature device', api.device.get('temperature').value);
+	            console.log('New message from humidity device', api.device.get('humidity').value);
 	        });
 	    });
 ```
