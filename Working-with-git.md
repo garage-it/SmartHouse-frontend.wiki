@@ -94,6 +94,7 @@ TG-REF #STATUS-slug
 REF: US/Issue/Task reference of the element you want to modify
 STATUS: New status slug to set, you can find all of them in: US STATUSES
 
+Read the doc to find all [possible statuses](https://tree.taiga.io/support/integrations/changing-elements-status-via-commit-message/)
 An example, please!
 
 ```
