@@ -1,5 +1,3 @@
-# Charts
-
 ## Library
 [Highcharts](http://www.highcharts.com/) library (based on [D3.js](https://d3js.org/))
 Includes [Highcharts](http://www.highcharts.com/demo), [Highstock](http://www.highcharts.com/stock/demo), [Highmaps](http://www.highcharts.com/maps/demo)
