@@ -19,6 +19,10 @@
     ```bash
     $ git config user.email "name@company.com"
     ```
+    For Windows users, set core.autocrlf to false to not change end of lines automatically ([refresh the repository after changing](https://help.github.com/articles/dealing-with-line-endings/#refreshing-a-repository-after-changing-line-endings)):
+    ```bash
+    $ git config core.autocrlf false
+    ```
 
 ## Commit comments
 
