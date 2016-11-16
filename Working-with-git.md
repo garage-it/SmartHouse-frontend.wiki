@@ -24,40 +24,71 @@
     $ git config core.autocrlf false
     ```
 
-## Commit comments
+### Commit Message Format
+Each commit message consists of a **header**, a **body** and a **footer**.  The header has a special
+format that includes a **type**, a **scope** and a **subject**:
 
-**Format:** `[TG-%ticket number%][%type%] %subject%`
+```
+<type>(<scope>): <subject>
+<BLANK LINE>
+<body>
+<BLANK LINE>
+<footer>
+```
 
-1. Message should start with Taiga **ticket number** within square brackets.
-2. Then should be specified **type** of commit within square brackets.
-3. And finally should be added message **subject**.
+For example:
 
-Commit subject should represent actual changes done by this commit in past tense.
+>``` feat(TG-XXXXX): Implemented some feature ```
 
-Prefer small commits, dedicated to a single problem. Changesets of 45 files are difficult to review and merge.
+>``` fix(TG-YYYYY, TG-ZZZZZ): Fixed some bugs that related to few tasks ```
+
+The **header** is mandatory and the **scope** of the header is optional.
+
+Any line of the commit message cannot be longer 100 characters! This allows the message to be easier
+to read on GitHub as well as in various git tools.
+
+### Revert
+If the commit reverts a previous commit, it should begin with `revert: `, followed by the header of the reverted commit. In the body it should say: `This reverts commit <hash>.`, where the hash is the SHA of the commit being reverted.
+
+### Type
+Must be one of the following:
+
+* **feat**: A new feature
+* **fix**: A bug fix
+* **docs**: Documentation only changes
+* **style**: Changes that do not affect the meaning of the code (white-space, formatting, missing
+  semi-colons, etc)
+* **refactor**: A code change that neither fixes a bug nor adds a feature
+* **perf**: A code change that improves performance
+* **test**: Adding missing tests
+* **chore**: Changes to the build process or auxiliary tools and libraries such as documentation
+  generation
+
+### Scope
+
+Scope is Taiga ticket ID.
 
 **:exclamation: General rule:** No commits without Taiga ticket ID in a commit message
 
 **:grey_exclamation: Note:** If your commit is not related to any ticket (e.g. refactoring, code cleaning, minor bug fixing), use `TG-TECH` placeholder.
 
-### Type
+### Subject
+The subject contains succinct description of the change.
+Prefer small commits, dedicated to a single problem. Changesets of 45 files are difficult to review and merge.
 
-Must be one of the following:
+* use the imperative, present tense: "change" not "changed" nor "changes"
+* don't capitalize first letter
+* no dot (.) at the end
 
-* **feat:** A new feature
-* **fix:** A bug fix
-* **docs:** Documentation only changes
-* **style:** Changes that do not affect the meaning of the code (white-space, formatting, missing semi-colons, etc)
-* **refactor:** A code change that neither fixes a bug nor adds a feature
-* **perf:** A code change that improves performance
-* **test:** Adding missing tests
-* **chore:** Changes to the build process or auxiliary tools and libraries such as documentation generation
+### Body
+Just as in the **subject**, use the imperative, present tense: "change" not "changed" nor "changes".
+The body should include the motivation for the change and contrast this with previous behavior.
 
-For example:
+### Footer
+The footer should contain any information about **Breaking Changes** and is also the place to
+reference GitHub issues that this commit **Closes**.
 
->`[TG-XXXXX]``[feat]` Implemented some feature.
-
->`[TG-YYYYY, TG-ZZZZZ]``[fix]` Fixed some bugs that related to few tasks.
+**Breaking Changes** should start with the word `BREAKING CHANGE:` with a space or two newlines. The rest of the commit message is then used for this.
 
 ## Rules
 
