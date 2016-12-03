@@ -1,4 +1,4 @@
-* [Git flow rules] (../code-style:-typescript)
+* [Git flow rules] (../working-with-git)
 
 Development rules
 =================
