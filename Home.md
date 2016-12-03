@@ -1,3 +1,9 @@
+Development rules
+=================
+* [Test driven development] (#tdd)
+* [Review process] (#review-process)
+* [Code styles] (#code-styles)
+
 TDD
 ---
 Development process is based on **T**est **D**riven **D**evelopment. This approach means test-first development where you write a test before you write the implementation.
