@@ -1,7 +1,3 @@
-Typescript Lints
-----------------
-All code must pass lint rules defined in the **[tslint.json](https://github.com/garage-it/SmartHouse-frontend/blob/master/tslint.json)** file and rules from **[codelyzer](https://www.npmjs.com/package/codelyzer)** library.
-
 TDD
 ---
 Development process is based on **T**est **D**riven **D**evelopment. This approach means test-first development where you write a test before you write the implementation.
@@ -26,3 +22,8 @@ Usually when you are working on the task you have a choice to work:
 And, then, create a pull request in the end to merge changes into the master.
 
 Every pull request firstly must be reviewed inside the team. It must collect at least _**3**_ **[ninja](https://www.review.ninja/)** stars in general (usually, 2 stars from the team members and, at least, one star outside the team).
+
+Code styles
+-----------
+* [TypeScript] (../code-style:-typescript)
+* [HTML + CSS] (../code-style:-html)
