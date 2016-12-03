@@ -1,6 +1,6 @@
 Typescript Lints
 ----------------
-All code must pass lint rules defined in the **[tslint.json](https://github.com/garage-it/SmartHouse-frontend/blob/master/tslint.json)** file.
+All code must pass lint rules defined in the **[tslint.json](https://github.com/garage-it/SmartHouse-frontend/blob/master/tslint.json)** file and rules from **[codelyzer](https://www.npmjs.com/package/codelyzer)** library.
 
 TDD
 ---
