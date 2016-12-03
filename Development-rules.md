@@ -18,3 +18,11 @@ Usual process for adding new feature:
 
 Review process
 --------------
+Usually when you are working on the task you have a choice to work:
+
+* in the separate branch or
+* clone the repository
+
+And, then, create a pull request in the end.
+
+Every pull request firstly must be reviewed inside the team. It must collect at least _**3**_ **[ninja](https://www.review.ninja/)** stars in general (usually, 2 stars from the team members and, at least, one star outside the team).
