@@ -1,5 +1,3 @@
-# HTML style guide
-
 ## BEM
 
 We are following BEM Methodology, using it's definitions and code structure conventions.   
