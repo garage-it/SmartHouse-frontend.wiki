@@ -1,4 +1,4 @@
-* [Git flow rules] (../working-with-git)
+* [Git flow rules] (working-with-git)
 
 Development rules
 =================
