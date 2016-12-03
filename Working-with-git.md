@@ -8,21 +8,21 @@
 
 * Open the **Terminal** application.
 * Go to the project root.
-* Setup your name and email address.   
+* Setup your name and email address. 
  
-    Your name will be used to label all your git commits. 
-    To specify it type everything after the `$` here:
-    ```bash
-    $ git config user.name "Name Surname"
-    ```
-    Configure the email address that will be associated with your git commits.
-    ```bash
-    $ git config user.email "name@company.com"
-    ```
-    For Windows users, set core.autocrlf to false to not change end of lines automatically ([refresh the repository after changing](https://help.github.com/articles/dealing-with-line-endings/#refreshing-a-repository-after-changing-line-endings)):
-    ```bash
-    $ git config core.autocrlf false
-    ```
+Your name will be used to label all your git commits. 
+To specify it type everything after the `$` here:
+```bash
+$ git config user.name "Name Surname"
+```
+Configure the email address that will be associated with your git commits.
+```bash
+$ git config user.email "name@company.com"
+```
+For Windows users, set core.autocrlf to false to not change end of lines automatically ([refresh the repository after changing](https://help.github.com/articles/dealing-with-line-endings/#refreshing-a-repository-after-changing-line-endings)):
+```bash
+$ git config core.autocrlf false
+```
 
 ### Commit Message Format
 Each commit message consists of a **header**, a **body** and a **footer**.  The header has a special
