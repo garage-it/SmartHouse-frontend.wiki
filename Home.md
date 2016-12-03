@@ -34,5 +34,5 @@ Every pull request firstly must be reviewed inside the team. It must collect at 
 
 Code styles
 -----------
-* [TypeScript] (../code-style:-typescript)
-* [HTML + CSS] (../code-style:-html)
+* [TypeScript] (code-style:-typescript)
+* [HTML + CSS] (code-style:-html)
