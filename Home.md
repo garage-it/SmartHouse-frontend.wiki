@@ -1,3 +1,5 @@
+* [Git flow rules] (../code-style:-typescript)
+
 Development rules
 =================
 * [Test driven development] (#tdd)
@@ -12,11 +14,12 @@ Development process is based on **T**est **D**riven **D**evelopment. This approa
 
 Usual process for adding new feature:
 
-1. Create tests for new functionality;
-2. Run all tests and see if the new tests fail;
-3. Implement the task;
-4. Run tests again and make sure they all passed;
-5. Refactor code until it's perfect.
+1. Create navigation map (list) - story decomposition;
+2. Create tests for new functionality;
+3. Run all tests and see if the new tests fail;
+4. Implement the task;
+5. Run tests again and make sure they all passed;
+6. Refactor code until it's perfect.
 
 Review process
 --------------
