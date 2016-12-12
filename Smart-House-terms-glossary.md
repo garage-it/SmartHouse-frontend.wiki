@@ -26,7 +26,7 @@
 
 **Tag** – way of sorting and filtering the lists of view on Home page (Map or Dashboard view), Settings page (Views tab).Tags are added in Constructor and in Settings page/Devices tab/Add new device page.
 
-**Devices page** – page which was formerly opened from Home page, current path is: Home page/Settings page/Devices tab.
+**Devices page** – page which was formerly opened from Home page, current path is: Home page/Settings page/Devices tab. Contains a list of all devices. New device can be added here.
 
 **Statistics page** – current path is Home page/Statistics page. Contains statistics information for each device.
 
