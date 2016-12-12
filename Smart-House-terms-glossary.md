@@ -4,11 +4,11 @@
 
 **Switcher** - type of devices that detects On/Off states of electricity, conditioner and other types of devices that can be turned on or off.
 
-**Camera** – video streaming device.
+**Camera** – video streaming type of device.
 
 **Servo** – type of device that detects state of pipelines in the premise and which can be operated within 0-360 ° range.
 
-**Scenario** – workflow created for managing interaction between different types of devices, e.g. Change the state of a switcher depending on a sensor’s condition.
+**Scenario** – it is not a device but a workflow created for managing interaction between different types of devices, e.g. Change the state of a switcher depending on a sensor’s condition. Is created on Scenarios page
 
 **View** – a visual entity that is created in two variants (Map view or Dashboard view) and is used for visual displaying of location and condition of each device.
 
