@@ -8,8 +8,6 @@
 
 **Servo** – type of device that detects state of pipelines in the premise and which can be operated within 0-360 ° range.
 
-**Home page** – Smart House main (landing) page, formerly named as Dashboard. Can be empty (when no view is created) or in two variants: Map view or Dashboard view.
-
 **Scenario** – workflow created for managing interaction between different types of devices, e.g. Change the state of a switcher depending on a sensor’s condition.
 
 **View** – a visual entity that is created in two variants (Map view or Dashboard view) and is used for visual displaying of location and condition of each device.
@@ -33,6 +31,8 @@
 **Constructor** – workflow which is used for creating and design of two types of view: Map view or Dashboard view. Is launched on Home page by clicking on “Create view” button.
 
 **Tag** – way of sorting and filtering the lists of view on Home page (Map or Dashboard view), Settings page (Views tab).Tags are added in Constructor and in Settings page/Devices tab/Add new device page.
+
+**Home page** – Smart House main (landing) page, formerly named as Dashboard. Can be empty (when no view is created) or in two variants: Map view or Dashboard view.
 
 **Devices page** – page which was formerly opened from Home page, current path is: Home page/Settings page/Devices tab. Contains a list of all devices. New device can be added here.
 
