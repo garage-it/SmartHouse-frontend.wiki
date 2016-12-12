@@ -35,10 +35,15 @@ Home page – Smart House main (landing) page, formerly named as Dashboard. Can 
 
 **Help page** - current path is Home page/Help page. Contains help information and Permissions description.
 
-**Sensor indicators and ranges**: 
-Temperature – indicator: T° (C°) range: -40°/+60°
-Humidity – indicator: % range: 0-100
-Pressure – indicator: Bar range: 700-800
-Lights – indicator: Lux range: 0-100
-CO2 – indicator: ppm range: 0-2000
+**Sensor indicators and ranges** : 
+
+Temperature – indicator: T° (C°) range: -40°/+60°.
+
+Humidity – indicator: % range: 0-100.
+
+Pressure – indicator: Bar range: 700-800.
+
+Lights – indicator: Lux range: 0-100.
+
+CO2 – indicator: ppm range: 0-2000.
 
