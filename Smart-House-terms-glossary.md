@@ -22,7 +22,7 @@
 
 **Active view** - a view can be selected as active in Constructor while creating or editing a view. Active view is displayed in the list of views on Home page. Both active and inactive views are displayed in Settings page/Views tab.
 
-**Inactive view ** - a view can be selected as inactive in Constructor while creating or editing a view. Inactive view is not displayed in the list of views on Home page. Both active and inactive views are displayed in Settings page/Views tab
+**Inactive view** - a view can be selected as inactive in Constructor while creating or editing a view. Inactive view is not displayed in the list of views on Home page. Both active and inactive views are displayed in Settings page/Views tab
 
 **Guest view** - a view that is displayed only for not logged user. A view can be selected as guest view in Constructor while creating or editing a view.
 
