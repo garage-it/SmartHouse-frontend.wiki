@@ -18,6 +18,14 @@
 
 **Dashboard view** - type of View that is created in Constructor by logged user and is used for visual detection of the current condition and managing for each device. Dashboard view is displayed on Home page. Devices displayed on Dashboard view are called widgets.
 
+**Default view** - a view which will be displayed for a user as default after log in. Can be Map or Dashboard view. A view can be selected as default in Constructor while creating or editing a view
+
+**Active view** - a view can be selected as active in Constructor while creating or editing a view. Active view is displayed in the list of views on Home page. Both active and inactive views are displayed in Settings page/Views tab.
+
+**Inactive view ** - a view can be selected as inactive in Constructor while creating or editing a view. Inactive view is not displayed in the list of views on Home page. Both active and inactive views are displayed in Settings page/Views tab
+
+**Guest view** - a view that is displayed only for not logged user. A view can be selected as guest view in Constructor while creating or editing a view.
+
 **Icons** – devices added to Map view. Display location for each device. Switchers can be managed (turned on/off), all other types are read-only.
 
 **Widgets** – devices added to Dashboard view. Display current state or value for each device, its statistics and can be managed: turned on/off (switchers,), changed degree (servo).
@@ -32,7 +40,7 @@
 
 **Scenario page** - current path is Home page/Scenario page. Contains list of scenarios for some devices.
 
-**Settings page** – current path is Home page/Settings page. Contains My Account (contains User profile info: User name, password, email), Devices, User List (formerly known as Roles and contains list of users indicating its rights - User or Admin), Views tabs (contains list of all views - active and inactive).
+**Settings page** – current path is Home page/Settings page. Contains My Account (contains User profile info: User name, password, email), Devices, User List (formerly known as Roles and contains list of users indicating their rights - User or Admin), Views tabs (contains list of all views - active and inactive).
 
 **Help page** - current path is Home page/Help page. Contains help information and Permissions description.
 
