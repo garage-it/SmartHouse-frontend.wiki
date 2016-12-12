@@ -32,7 +32,7 @@
 
 **Scenario page** - current path is Home page/Scenario page. Contains list of scenarios for some devices.
 
-**Settings page** – current path is Home page/Settings page. Contains My Account (contains User profile info: User name, password, email), Devices, User List (formerly known as Roles), Views tabs (contains list of all views - active and inactive).
+**Settings page** – current path is Home page/Settings page. Contains My Account (contains User profile info: User name, password, email), Devices, User List (formerly known as Roles and contains list of users indicating its rights - User or Admin), Views tabs (contains list of all views - active and inactive).
 
 **Help page** - current path is Home page/Help page. Contains help information and Permissions description.
 
