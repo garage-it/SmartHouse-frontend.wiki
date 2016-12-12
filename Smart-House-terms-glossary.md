@@ -12,7 +12,7 @@
 
 **Scenario** – workflow created for managing interaction between different types of devices, e.g. Change the state of a switcher depending on a sensor’s condition.
 
-**View** – an entity that is created in two variants (Map view or Dashboard view) and is used for visual displaying of location and condition of each device.
+**View** – a visual entity that is created in two variants (Map view or Dashboard view) and is used for visual displaying of location and condition of each device.
 
 **Map view** – type of View that is created in Constructor by logged user and is used for visual detection of the location for each device.  Map view is displayed on Home page. Devices displayed on Map view are called icons.
 
