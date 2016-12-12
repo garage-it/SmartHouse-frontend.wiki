@@ -19,14 +19,22 @@ Home page – Smart House main (landing) page, formerly named as Dashboard. Can 
 
 **Icons** – devices added to Map view. Display location for each device. Switchers can be managed (turned on/off), all other types are read-only.
 
-**Widgets **– devices added to Dashboard view. Display current state or value for each device, its statistics and can be managed: turned on/off (switchers,), changed degree (servo)
-**Constructor **– workflow which is used for creating and design of two types of view: Map view or Dashboard view. Is launched on Home page by clicking on “Create view” button
-**Tag **– way of sorting and filtering the lists of view on Home page (Map or Dashboard view), Settings page (Views tab).Tags are added in Constructor and in Settings page/Devices tab/Add new device page
-**Devices page** – page which was formerly opened from Home page, current path is: Home page/Settings page/ Devices tab
-**Statistics page** – current path is Home page/Statistics page. Contains statistics information for each device
-**Scenario page** - current path is Home page/Scenario page. Contains list of scenarios for each device
-**Settings page** – current path is Home page/Settings page. Contains My Account, Devices, User List (formerly known as Roles), Views tabs
+**Widgets** – devices added to Dashboard view. Display current state or value for each device, its statistics and can be managed: turned on/off (switchers,), changed degree (servo).
+
+**Constructor** – workflow which is used for creating and design of two types of view: Map view or Dashboard view. Is launched on Home page by clicking on “Create view” button.
+
+**Tag** – way of sorting and filtering the lists of view on Home page (Map or Dashboard view), Settings page (Views tab).Tags are added in Constructor and in Settings page/Devices tab/Add new device page.
+
+**Devices page** – page which was formerly opened from Home page, current path is: Home page/Settings page/Devices tab.
+
+**Statistics page** – current path is Home page/Statistics page. Contains statistics information for each device.
+
+**Scenario page** - current path is Home page/Scenario page. Contains list of scenarios for each device.
+
+**Settings page** – current path is Home page/Settings page. Contains My Account, Devices, User List (formerly known as Roles), Views tabs.
+
 **Help page** - current path is Home page/Help page. Contains help information and Permissions description.
+
 **Sensor indicators and ranges**: 
 Temperature – indicator: T° (C°) range: -40°/+60°
 Humidity – indicator: % range: 0-100
