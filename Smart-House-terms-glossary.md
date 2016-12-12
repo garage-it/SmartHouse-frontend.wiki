@@ -20,11 +20,11 @@
 
 **Default view** - a view which will be displayed for a user as default after log in. Can be Map or Dashboard view. A view can be selected as default in Constructor while creating or editing a view
 
-**Active view** - a view can be selected as active in Constructor while creating or editing a view. Active view is displayed in the list of views on Home page. Both active and inactive views are displayed in Settings page/Views tab.
+**Active view** - a view can be selected as active in Constructor while creating or editing a view. Active view is displayed in the list of views on Home page. Can be Map or Dashboard view. Both active and inactive views are displayed in Settings page/Views tab.
 
-**Inactive view** - a view can be selected as inactive in Constructor while creating or editing a view. Inactive view is not displayed in the list of views on Home page. Both active and inactive views are displayed in Settings page/Views tab
+**Inactive view** - a view can be selected as inactive in Constructor while creating or editing a view. Inactive view is not displayed in the list of views on Home page. Can be Map or Dashboard view. Both active and inactive views are displayed in Settings page/Views tab
 
-**Guest view** - a view that is displayed only for not logged user. A view can be selected as guest view in Constructor while creating or editing a view.
+**Guest view** - a view that is displayed only for not logged user. A view can be selected as guest view in Constructor while creating or editing a view. Can be Map or Dashboard view.
 
 **Icons** – devices added to Map view. Display location for each device. Switchers can be managed (turned on/off), all other types are read-only.
 
