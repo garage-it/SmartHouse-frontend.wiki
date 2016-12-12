@@ -6,8 +6,9 @@
 
 **Camera** – video streaming device.
 
-**Servo** – type of device that detects state of pipelines in the premise and which can be operated within 0-360 ° range
-Home page – Smart House main (landing) page, formerly named as Dashboard. Can be empty (when no view is created) or in two variants: Map view or Dashboard view.
+**Servo** – type of device that detects state of pipelines in the premise and which can be operated within 0-360 ° range.
+
+**Home page** – Smart House main (landing) page, formerly named as Dashboard. Can be empty (when no view is created) or in two variants: Map view or Dashboard view.
 
 **Scenario** – workflow created for managing interaction between different types of devices, e.g. Change the state of a switcher depending on a sensor’s condition.
 
