@@ -1,4 +1,4 @@
-**Device **– technical adjustment performing different functionality and can be of four types: sensor, switcher, camera and servo. (Formerly known as widgets.) Devices can be created/added in Settings page/Devices tab/Add new device page
+**Device **– technical adjustment performing different functionality and can be of four types: sensor, switcher, camera and servo. (Formerly known as widgets.) Devices can be created/added in Settings page/Devices tab/Add new device page.> 
 **Sensor **– type of devices that detects different states of the premise: temperature, pressure, CO2, humidity, illumination etc. Sensor can be simple sensors and sensor locks. Sensor locks detect the state of locked/unlocked for windows, doors etc.
 **Switcher **- type of devices that detects On/Off states of electricity, conditioner and other types of devices that can be turned on or off
 **Camera **– video streaming device
