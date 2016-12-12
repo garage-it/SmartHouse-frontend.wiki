@@ -30,7 +30,7 @@
 
 **Statistics page** – current path is Home page/Statistics page. Contains statistics information for each device.
 
-**Scenario page** - current path is Home page/Scenario page. Contains list of scenarios for each device.
+**Scenario page** - current path is Home page/Scenario page. Contains list of scenarios for some devices.
 
 **Settings page** – current path is Home page/Settings page. Contains My Account, Devices, User List (formerly known as Roles), Views tabs.
 
