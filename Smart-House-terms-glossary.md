@@ -30,7 +30,7 @@
 
 **Constructor** – workflow which is used for creating and design of two types of view: Map view or Dashboard view. Is launched on Home page by clicking on “Create view” button.
 
-**Tag** – way of sorting and filtering the lists of view on Home page (Map or Dashboard view), Settings page (Views tab).Tags are added in Constructor and in Settings page/Devices tab/Add new device page.
+**Tag** – way of sorting and filtering the lists of view on Home page (Map or Dashboard view), Settings page (Views tab).Tags are added in Constructor and in Settings page/Devices tab.
 
 **Home page** – Smart House main (landing) page, formerly named as Dashboard. Can be empty (when no view is created) or in two variants: Map view or Dashboard view.
 
