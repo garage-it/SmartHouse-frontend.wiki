@@ -12,9 +12,9 @@
 
 **View** – a visual entity that is created in two variants (Map view or Dashboard view) and is used for visual displaying of location and condition of each device.
 
-**Map view** – type of View that is created in Constructor by logged user and is used for visual detection of the location for each device.  Map view is displayed on Home page. Devices displayed on Map view are called icons.
+**Map view** – type of View (sub-view) that is created in Constructor by logged user and is used for visual detection of the location for each device.  Map view is displayed on Home page. Devices displayed on Map view are called icons.
 
-**Dashboard view** - type of View that is created in Constructor by logged user and is used for visual detection of the current condition and managing for each device. Dashboard view is displayed on Home page. Devices displayed on Dashboard view are called widgets.
+**Dashboard view** - type of View (sub-view) that is created in Constructor by logged user and is used for visual detection of the current condition and managing for each device. Dashboard view is displayed on Home page. Devices displayed on Dashboard view are called widgets.
 
 **Default view** - a view which will be displayed for a user as default after log in. Can be Map or Dashboard view. A view can be selected as default in Constructor while creating or editing a view
 
