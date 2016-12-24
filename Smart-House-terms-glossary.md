@@ -16,7 +16,7 @@
 
 **Dashboard view** - type of View (sub-view) that is created in Constructor by logged user and is used for visual detection of the current condition and managing for each device. Dashboard view is displayed on Home page. Devices displayed on Dashboard view are called widgets.
 
-**Default view** - a view which will be displayed for a user as default after log in. Can be Map or Dashboard view. A view can be selected as default in Constructor while creating or editing a view
+**Default view** - a sub-view (one of two) which will be displayed for a user as default. Can be Map or Dashboard view. A view can be selected as default in Constructor while creating or editing a view
 
 **Active view** - a view can be selected as active in Constructor while creating or editing a view. Active view is displayed in the list of views on Home page. Can be Map or Dashboard view. Both active and inactive views are displayed in Settings page/Views tab.
 
